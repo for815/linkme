@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="240" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1" />
+      <stop offset="50%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#EC4899" />
+    </linearGradient>
+    <linearGradient id="shine" x1="40" y1="20" x2="200" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="120" fill="url(#bg)" />
+  <circle cx="120" cy="120" r="112" fill="url(#shine)" />
+  <!-- Head -->
+  <circle cx="120" cy="96" r="36" fill="#FFFFFF" fill-opacity="0.95" />
+  <!-- Shoulders -->
+  <path
+    d="M54 202C54 166.654 83.549 140 120 140C156.451 140 186 166.654 186 202"
+    fill="#FFFFFF"
+    fill-opacity="0.95"
+  />
+  <!-- Subtle sparkle accent -->
+  <path
+    d="M178 52L181.5 60.5L190 64L181.5 67.5L178 76L174.5 67.5L166 64L174.5 60.5L178 52Z"
+    fill="#FDE68A"
+  />
+</svg>
