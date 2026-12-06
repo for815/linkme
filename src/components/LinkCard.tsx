@@ -44,12 +44,13 @@ interface LinkCardProps {
 export function LinkCard({ link, clickCount, onSelect }: LinkCardProps) {
   const Icon = CATEGORY_ICON_MAP[link.category];
   const badgeClass = CATEGORY_BADGE_CLASS_MAP[link.category];
+  const isHttpLink = /^https?:\/\//i.test(link.url);
 
   return (
     <a
       href={link.url}
-      target="_blank"
-      rel="noopener noreferrer"
+      target={isHttpLink ? "_blank" : undefined}
+      rel={isHttpLink ? "noopener noreferrer" : undefined}
       onClick={() => onSelect(link.id)}
       className="group flex min-h-[68px] w-full items-center justify-between gap-3 rounded-2xl border border-slate-200/90 bg-white/90 px-4 py-3.5 shadow-sm backdrop-blur-sm transition duration-200 hover:-translate-y-0.5 hover:border-indigo-300 hover:bg-white hover:shadow-md active:translate-y-0 active:scale-[0.99] dark:border-slate-800 dark:bg-slate-900/80 dark:hover:border-indigo-500/60 dark:hover:bg-slate-900"
     >

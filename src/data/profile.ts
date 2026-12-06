@@ -3,7 +3,7 @@ import type { LinkItem, ProfileInfo } from "@/types/linkme";
 export const DEFAULT_PROFILE: ProfileInfo = {
   name: "punkin",
   bio: "일상을 즐기는 사람",
-  avatarUrl: "/avatar.svg",
+  avatarUrl: "/Punkin.JPG",
   handle: "@punkin",
 };
 
@@ -12,7 +12,7 @@ export const DEFAULT_LINKS: LinkItem[] = [
     id: "github",
     title: "GitHub",
     subtitle: "소스코드와 프로젝트",
-    url: "https://github.com",
+    url: "https://github.com/for815",
     category: "github",
     initialClicks: 128,
   },
@@ -20,16 +20,16 @@ export const DEFAULT_LINKS: LinkItem[] = [
     id: "blog",
     title: "블로그",
     subtitle: "일상에 대한 기록",
-    url: "https://velog.io",
+    url: "https://blog.naver.com/gamgam76",
     category: "blog",
     initialClicks: 94,
   },
   {
-    id: "portfolio",
-    title: "포트폴리오",
-    subtitle: "기술과 성과",
-    url: "https://vercel.com",
-    category: "portfolio",
+    id: "email",
+    title: "E-mail",
+    subtitle: "말 걸어보기",
+    url: "mailto:for815@gmail.com",
+    category: "email",
     initialClicks: 76,
   },
 ];
