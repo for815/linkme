@@ -150,10 +150,10 @@ export function LinkCard({ link, clickCount, onSelect }: LinkCardProps) {
         ) : (
           <span
             className="inline-flex items-center gap-1 rounded-full bg-slate-100 px-2.5 py-1 text-[11px] font-medium tabular-nums text-slate-600 dark:bg-slate-800 dark:text-slate-300"
-            title={`클릭 수 ${clickCount}회`}
+            title={`클릭 수 ${clickCount.toLocaleString("ko-KR")}회`}
           >
             <MousePointerClick className="h-3 w-3 text-indigo-500 dark:text-indigo-400" aria-hidden="true" />
-            {clickCount.toLocaleString("ko-KR")}
+            {clickCount.toLocaleString("ko-KR")}회
           </span>
         )}
         <ArrowUpRight
