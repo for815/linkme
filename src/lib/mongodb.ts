@@ -14,9 +14,9 @@ declare global {
 }
 
 function getClientPromise(): Promise<MongoClient> {
-  const uri = process.env.MONGDB_URI;
+  const uri = process.env.MONGODB_URI;
   if (!uri) {
-    throw new Error("MONGDB_URI environment variable is not defined.");
+    throw new Error("MONGODB_URI environment variable is not defined.");
   }
 
   if (!globalThis.__mongoClientPromise) {
